@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Мой планер</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <aside id="sidebar"></aside>
+  <div id="shell">
+    <header id="topbar">
+      <button id="menuBtn" aria-label="Меню">☰</button>
+      <form id="capture">
+        <input id="captureInput" type="text" placeholder="Быстрая мысль — разберу потом" autocomplete="off">
+      </form>
+    </header>
+    <main id="main"></main>
+  </div>
+  <div id="toast"></div>
+
+  <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-app-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-auth-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-firestore-compat.js"></script>
+  <script src="js/firebase-config.js"></script>
+  <script src="js/storage.js"></script>
+  <script src="js/sync.js"></script>
+  <script src="js/ui.js"></script>
+  <script src="js/wishes.js"></script>
+  <script src="js/moodboard.js"></script>
+  <script src="js/hobbies.js"></script>
+  <script src="js/study.js"></script>
+  <script src="js/content.js"></script>
+  <script src="js/reports.js"></script>
+  <script src="js/diary.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
