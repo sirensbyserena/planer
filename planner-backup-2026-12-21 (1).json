@@ -1,0 +1,531 @@
+{
+  "tasks": [
+    {
+      "id": "ohcvppumxvg0x6n",
+      "title": "пройти первый урок по китайскому языку",
+      "date": "2026-12-19",
+      "time": null,
+      "done": true,
+      "created": 1797746795519
+    },
+    {
+      "id": "wydt5a2mxvg3qe0",
+      "title": "собрать карту желаний",
+      "date": "2026-12-19",
+      "time": null,
+      "done": true,
+      "created": 1797746926680
+    },
+    {
+      "id": "mqdly5fmxvg6slp",
+      "title": "заполнить страницу - 100 желаний",
+      "date": "2026-12-21",
+      "time": null,
+      "done": false,
+      "created": 1797747069517
+    },
+    {
+      "id": "9enbqmrmxvg99er",
+      "title": "поехать в университет и забрать диплом",
+      "date": "2026-12-22",
+      "time": null,
+      "done": false,
+      "created": 1797747184611
+    },
+    {
+      "id": "i3tjasymxvg9lim",
+      "title": "съездить на фотосессию для паспорта",
+      "date": "2026-12-22",
+      "time": null,
+      "done": false,
+      "created": 1797747200302
+    },
+    {
+      "id": "muaolegmxvg9rrb",
+      "title": "обновить паспорт",
+      "date": "2026-12-23",
+      "time": null,
+      "done": false,
+      "created": 1797747208391
+    },
+    {
+      "id": "l2o2wq9mxvgbrbw",
+      "title": "убраться в квартире - накормить кота",
+      "date": "2026-12-20",
+      "time": null,
+      "done": true,
+      "created": 1797747301148
+    },
+    {
+      "id": "3medjurmxvgd8o5",
+      "title": "обновить страницу instagram",
+      "date": "2026-12-21",
+      "time": null,
+      "done": false,
+      "created": 1797747370277
+    },
+    {
+      "id": "qsu5cp6mxvge7h3",
+      "title": "составление курсов и секций",
+      "date": "2026-12-21",
+      "time": null,
+      "done": false,
+      "created": 1797747415383
+    },
+    {
+      "id": "fr0pjr7mxvgfab2",
+      "title": "сводить Мусю к ветеринару",
+      "date": "2026-12-24",
+      "time": null,
+      "done": false,
+      "created": 1797747465710
+    },
+    {
+      "id": "g0og9aymxvife0o",
+      "title": "предложить Раяшке сделку - она результаты по эге на 4, а я ей курс на фигурное катание + коньки",
+      "date": "2026-12-20",
+      "time": null,
+      "done": true,
+      "created": 1797750829752
+    },
+    {
+      "id": "mqabnlqmxvifzmy",
+      "title": "распланировать подарки близким + бюджет",
+      "date": "2026-12-20",
+      "time": null,
+      "done": true,
+      "created": 1797750857770
+    },
+    {
+      "id": "n7vmc4amxvigrmh",
+      "title": "составить резюме для работы с ИИ и выложить на всех актуальных сайтах и маркетплейсах",
+      "date": "2026-12-21",
+      "time": null,
+      "done": false,
+      "created": 1797750894041
+    },
+    {
+      "id": "j62gde7mxvikahv",
+      "title": "утренняя растяжка",
+      "date": "2026-12-20",
+      "time": null,
+      "done": true,
+      "created": 1797751058467
+    },
+    {
+      "id": "6gdkkfkmxvrnsho",
+      "title": "искупаться",
+      "date": "2026-12-20",
+      "time": null,
+      "done": true,
+      "created": 1797766338300
+    },
+    {
+      "id": "7tvoafxmxweujq8",
+      "title": "лекция по математике",
+      "date": "2026-12-20",
+      "time": null,
+      "done": true,
+      "created": 1797805284704
+    },
+    {
+      "id": "5q02c9umxwevykb",
+      "title": "разработать вектор онлайн работы для заработка с помощью ИИ",
+      "date": "2026-12-20",
+      "time": null,
+      "done": true,
+      "created": 1797805350587
+    },
+    {
+      "id": "nliw2i2mxwew7je",
+      "title": "лекция по английскому",
+      "date": "2026-12-20",
+      "time": null,
+      "done": true,
+      "created": 1797805362218
+    },
+    {
+      "id": "n055ztbmxwewlwe",
+      "title": "лекция по китайскому языку",
+      "date": "2026-12-21",
+      "time": null,
+      "done": false,
+      "created": 1797805380830
+    }
+  ],
+  "inbox": [
+    {
+      "id": "jqr5ub1mxwez03g",
+      "text": "сегодня много работы, есть отсек лекций (математика, китайский и английский), так же личные дела (инста, желания, курсы, др и тд), также домашние дела (уборка, котик-а). важность которых строится по убыванию",
+      "created": 1797805492540
+    }
+  ],
+  "updated": 1797812555836,
+  "board": {
+    "title": "Мой год",
+    "words": [],
+    "photos": []
+  },
+  "wishes": [
+    {
+      "id": "p7798jpmxvrp4u5",
+      "text": "получить права на вождение машины - механика и автомат",
+      "done": false,
+      "doneAt": null,
+      "created": 1797766400957
+    },
+    {
+      "id": "277d6smmxvrq0fw",
+      "text": "сдать в марте- апреле IELTS на 8 или 9",
+      "done": false,
+      "doneAt": null,
+      "created": 1797766441916
+    },
+    {
+      "id": "7psrvilmxvrqnqc",
+      "text": "сдать HSK на 4-5 до подачи документов в китайский вуз",
+      "done": false,
+      "doneAt": null,
+      "created": 1797766472100
+    },
+    {
+      "id": "a86xic2mxvru4oe",
+      "text": "получить загранпаспорт",
+      "done": false,
+      "doneAt": null,
+      "created": 1797766634030
+    },
+    {
+      "id": "57zhtuwmxvruh80",
+      "text": "закрыть кредит в Тбанке",
+      "done": false,
+      "doneAt": null,
+      "created": 1797766650288
+    },
+    {
+      "id": "1mkp552mxvrv7t6",
+      "text": "Купить MacBook M5 Max 16\" 64 Гб 2Тб",
+      "done": false,
+      "doneAt": null,
+      "created": 1797766684746
+    },
+    {
+      "id": "n2rwgfumxvrwan6",
+      "text": "Приобрести машину Mercedes Benz-G",
+      "done": false,
+      "doneAt": null,
+      "created": 1797766735074
+    },
+    {
+      "id": "9jtdtu4mxvrwm8d",
+      "text": "камера sony",
+      "done": false,
+      "doneAt": null,
+      "created": 1797766750093
+    },
+    {
+      "id": "6ec29nwmxvry3ip",
+      "text": "первый полноформатный музыкальный альбом",
+      "done": false,
+      "doneAt": null,
+      "created": 1797766819153
+    },
+    {
+      "id": "8688a84mxvryuv8",
+      "text": "успешный проект Sora Ai Engineering",
+      "done": false,
+      "doneAt": null,
+      "created": 1797766854596
+    },
+    {
+      "id": "551t31ymxvrzlot",
+      "text": "Успешное производство и запуск бренда машин SALMA",
+      "done": false,
+      "doneAt": null,
+      "created": 1797766889357
+    },
+    {
+      "id": "wsp8m1kmxvs08ey",
+      "text": "первый музыкальный концерт на большую аудиторию",
+      "done": false,
+      "doneAt": null,
+      "created": 1797766918810
+    },
+    {
+      "id": "ow86ys3mxvs0xne",
+      "text": "виниловый проигрыватель",
+      "done": false,
+      "doneAt": null,
+      "created": 1797766951514
+    },
+    {
+      "id": "f8r6n7hmxvs1bs7",
+      "text": "доска на колесиках для помечания маркером",
+      "done": false,
+      "doneAt": null,
+      "created": 1797766969831
+    },
+    {
+      "id": "0zyesgfmxvs1xx1",
+      "text": "научиться стрельбе с оружием - всех видов",
+      "done": false,
+      "doneAt": null,
+      "created": 1797766998517
+    },
+    {
+      "id": "62f58bzmxvs23al",
+      "text": "научиться самообороне",
+      "done": false,
+      "doneAt": null,
+      "created": 1797767005485
+    },
+    {
+      "id": "b01jxxxmxvs2bwn",
+      "text": "научиться стрельбе из лука",
+      "done": false,
+      "doneAt": null,
+      "created": 1797767016647
+    },
+    {
+      "id": "y3tdsfkmxvs349y",
+      "text": "купить квартиру в центре города - пентхаус с террасой на высоком этаже",
+      "done": false,
+      "doneAt": null,
+      "created": 1797767053414
+    },
+    {
+      "id": "bj0znkumxvs5swl",
+      "text": "построить, глубоко в горах Галанчожского района, высотный дом со стеклянным куполом и уходящий глубоко под землю на этажей 15 лабораторию и бункер",
+      "done": false,
+      "doneAt": null,
+      "created": 1797767178645
+    },
+    {
+      "id": "5lkkgnhmxvs6fxt",
+      "text": "скинуть 5 килограммов жира в весе",
+      "done": false,
+      "doneAt": null,
+      "created": 1797767208497
+    },
+    {
+      "id": "npd7wm1mxvs7qrb",
+      "text": "собрать коллекцию духов из любимых араматов",
+      "done": false,
+      "doneAt": null,
+      "created": 1797767269175
+    },
+    {
+      "id": "gndk89qmxvs862c",
+      "text": "научиться танцевать и не сковывать себя",
+      "done": false,
+      "doneAt": null,
+      "created": 1797767289012
+    },
+    {
+      "id": "dlde285mxvs8p76",
+      "text": "поступить в китайский вуз мечты",
+      "done": false,
+      "doneAt": null,
+      "created": 1797767313810
+    }
+  ],
+  "hobbies": [
+    {
+      "id": "4xuowi3mxv5qelw",
+      "logs": {
+        "2026-12-20": 90
+      },
+      "created": 1797729508724,
+      "name": "Китайский",
+      "emoji": "✨",
+      "note": "изучение китайского языка по плейлистам",
+      "goal": 5,
+      "course": {
+        "total": 28,
+        "done": 1,
+        "unit": "шагов"
+      }
+    },
+    {
+      "id": "twpmgbxmxvic2z5",
+      "logs": {
+        "2026-12-20": 15
+      },
+      "created": 1797750675473,
+      "name": "Pilates",
+      "emoji": "✨",
+      "note": "утренняя или вечерняя (перед сном) тренировка на растяжку и тонус мыщц",
+      "goal": 5,
+      "course": {
+        "total": 448,
+        "done": 1,
+        "unit": "workout"
+      }
+    },
+    {
+      "id": "eeo260fmxvvsj3y",
+      "logs": {
+        "2026-12-21": 90
+      },
+      "created": 1797773277886,
+      "name": "English",
+      "emoji": "✨",
+      "note": "изучение английского языка",
+      "goal": 5,
+      "course": null
+    },
+    {
+      "id": "wnllq78mxweryz7",
+      "logs": {
+        "2026-12-21": 100
+      },
+      "created": 1797805164499,
+      "name": "Математический анализ",
+      "emoji": "✨",
+      "note": "",
+      "goal": 4,
+      "course": null
+    }
+  ],
+  "study": {
+    "items": [
+      {
+        "id": "fvpliyhmxumq3ef",
+        "steps": [
+          {
+            "id": "fktgtrwmxumq3ef",
+            "t": "- пройти все разговорные модули на ютубе",
+            "done": false
+          },
+          {
+            "id": "nyuhi7lmxumq3ef",
+            "t": "- написать тест и сдать экзамен на HSK 2 - за месяц",
+            "done": false
+          }
+        ],
+        "created": 1797697581495,
+        "kind": "course",
+        "title": "HSK",
+        "where": "китайский язык",
+        "start": "2026-12-19",
+        "deadline": "2027-01-19",
+        "note": ""
+      },
+      {
+        "id": "ae3y6enmxumsbqs",
+        "steps": [
+          {
+            "id": "erlelybmxumsbqs",
+            "t": "сделать каркас модулю",
+            "done": false
+          },
+          {
+            "id": "a0ffc4dmxumsbqs",
+            "t": "создать базу данных",
+            "done": false
+          },
+          {
+            "id": "ofgva13mxumsbqs",
+            "t": "доучить модель по профильным темам",
+            "done": false
+          },
+          {
+            "id": "ua6ldenmxumsbqs",
+            "t": "развить идею и запатентовать",
+            "done": false
+          },
+          {
+            "id": "d66mbr5mxumsbqs",
+            "t": "продвинуть в массы",
+            "done": false
+          }
+        ],
+        "created": 1797697685620,
+        "kind": "project",
+        "title": "Sora Ai Engeenier",
+        "where": "Ai разработка для портфолио и жизни)",
+        "start": "2026-12-19",
+        "deadline": "2027-02-19",
+        "note": ""
+      },
+      {
+        "id": "4275sg0mxumxfxh",
+        "steps": [
+          {
+            "id": "q1puanmmxumxfxh",
+            "t": "- найти где можно сдать",
+            "done": false
+          },
+          {
+            "id": "1yh9q2smxumxfxh",
+            "t": "- оформить все документы",
+            "done": false
+          },
+          {
+            "id": "wjdx1glmxumxfxh",
+            "t": "- сдать",
+            "done": false
+          }
+        ],
+        "created": 1797697924325,
+        "kind": "course",
+        "title": "IELTS",
+        "where": "английский язык",
+        "start": "2026-12-19",
+        "deadline": "2027-03-01",
+        "note": ""
+      },
+      {
+        "id": "yxrno39mxvrtipc",
+        "steps": [
+          {
+            "id": "ryz0qs2mxvrtipc",
+            "t": "- подготовка",
+            "done": false
+          },
+          {
+            "id": "ke81nkfmxvrtipc",
+            "t": "- сдача",
+            "done": false
+          },
+          {
+            "id": "otfn8k1mxvrtipc",
+            "t": "- подать с документами на поступление",
+            "done": false
+          }
+        ],
+        "created": 1797766605552,
+        "kind": "course",
+        "title": "CSCA",
+        "where": "вступительные экзамены в вуз",
+        "start": "2026-12-20",
+        "deadline": "2027-03-01",
+        "note": ""
+      }
+    ]
+  },
+  "content": {
+    "items": []
+  },
+  "diary": {
+    "entries": {
+      "2026-12-19": {
+        "text": "Привет. Меня зовут Серена. Сегодня я создала этот сайт. Мои родители сейчас находятся в Чечне на празднике. Я собрала чуть-чуть мудборд  для своего 2027 года. Мне сейчас 20 лет. Мне исполнилось 20 лет 16 декабря.",
+        "mood": 4,
+        "created": 1797641337951,
+        "updated": 1797641483607,
+        "over": {
+          "Мне исполнилось 20 лет 16 декабря.": "Эмоции",
+          "Мне сейчас 20 лет.": "Эмоции",
+          "Я собрала чуть-чуть мудборд  для своего 2027 года.": "Эмоции"
+        }
+      },
+      "2026-12-20": {
+        "text": "по поводу подарков близким: \n1. у мамы др 29 декабря а это чрез неде5лю и пару дней, в планах подарить цветы и что то еще, возможнно торт и что то из косметики - да! было бы идеально\n\n2. Жиммама 14 февраля - букет, шоколад + деньги 10 тыс\n\n3. 16 февраля др Хавашки на ее др надо будет заморочится, в идеале купить Playstation 5 и думаю к нему можно будет либо какой то красивый стилизованный чехол для ноута (если такие есть) либо накинуть все сверху парой свитеров, носков и ради прикола едой с доставки.\n\n4. Тома -\n\n5. Бишка - насчет нее прям нужно подумать, продумать и сделать по типу большое мероприятие так как она всегда об этом мечтала, и надо будет запрячь всех. у нее др 3 марта. может билеты заграницу?",
+        "mood": 0,
+        "created": 1797772718342,
+        "updated": 1797773171975
+      }
+    }
+  }
+}
